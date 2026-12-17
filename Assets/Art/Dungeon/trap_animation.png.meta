@@ -1,0 +1,6936 @@
+fileFormatVersion: 2
+guid: 29803bac897a2e946bc867ec2abf228f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5159668621130610765
+    second: trap_animation_0
+  - first:
+      213: -3181873047013513522
+    second: trap_animation_1
+  - first:
+      213: 6060364051883591738
+    second: trap_animation_2
+  - first:
+      213: -3278529959534556783
+    second: trap_animation_3
+  - first:
+      213: -2642446536169503005
+    second: trap_animation_4
+  - first:
+      213: 4907533917192894730
+    second: trap_animation_5
+  - first:
+      213: -6510833782055802075
+    second: trap_animation_6
+  - first:
+      213: 7514011147361318255
+    second: trap_animation_7
+  - first:
+      213: 277962840767097870
+    second: trap_animation_8
+  - first:
+      213: -3862876964262839824
+    second: trap_animation_9
+  - first:
+      213: 3905323209863592590
+    second: trap_animation_10
+  - first:
+      213: 817341159072259439
+    second: trap_animation_11
+  - first:
+      213: -3761326309877276820
+    second: trap_animation_12
+  - first:
+      213: -6234721130317223191
+    second: trap_animation_13
+  - first:
+      213: 5051701749771455801
+    second: trap_animation_14
+  - first:
+      213: 7919989764642830309
+    second: trap_animation_15
+  - first:
+      213: 4983595621129237328
+    second: trap_animation_16
+  - first:
+      213: -6679115454829050586
+    second: trap_animation_17
+  - first:
+      213: -8805200881487489192
+    second: trap_animation_18
+  - first:
+      213: -8288362843499940552
+    second: trap_animation_19
+  - first:
+      213: 7629614076396107867
+    second: trap_animation_20
+  - first:
+      213: 6726077025059017656
+    second: trap_animation_21
+  - first:
+      213: -3034046447496131986
+    second: trap_animation_22
+  - first:
+      213: -5568122852970227344
+    second: trap_animation_23
+  - first:
+      213: 4078791978217523183
+    second: trap_animation_24
+  - first:
+      213: -1227787586590896834
+    second: trap_animation_25
+  - first:
+      213: 6221121424087313889
+    second: trap_animation_26
+  - first:
+      213: 4719455233259149112
+    second: trap_animation_27
+  - first:
+      213: 6605838200490068991
+    second: trap_animation_28
+  - first:
+      213: -2351090010029108898
+    second: trap_animation_29
+  - first:
+      213: -306339745072000830
+    second: trap_animation_30
+  - first:
+      213: 7658755416174818106
+    second: trap_animation_31
+  - first:
+      213: 3249192422106418751
+    second: trap_animation_32
+  - first:
+      213: 8947384933930696425
+    second: trap_animation_33
+  - first:
+      213: 7608336259042892122
+    second: trap_animation_34
+  - first:
+      213: -348344332542139241
+    second: trap_animation_35
+  - first:
+      213: 7200121611940081206
+    second: trap_animation_36
+  - first:
+      213: 6307071267507060655
+    second: trap_animation_37
+  - first:
+      213: -7080850961125899787
+    second: trap_animation_38
+  - first:
+      213: 7014152625603634809
+    second: trap_animation_39
+  - first:
+      213: -2008729658790606464
+    second: trap_animation_40
+  - first:
+      213: -5996362787090189987
+    second: trap_animation_41
+  - first:
+      213: 3170947651086856939
+    second: trap_animation_42
+  - first:
+      213: -419978204748257644
+    second: trap_animation_43
+  - first:
+      213: 3968521399707093362
+    second: trap_animation_44
+  - first:
+      213: 2773370689164954630
+    second: trap_animation_45
+  - first:
+      213: -7380491446540059994
+    second: trap_animation_46
+  - first:
+      213: 8553580877001632781
+    second: trap_animation_47
+  - first:
+      213: -5216101591813361611
+    second: trap_animation_48
+  - first:
+      213: 6831305030123887075
+    second: trap_animation_49
+  - first:
+      213: -6696102372842852813
+    second: trap_animation_50
+  - first:
+      213: 7011609371734515598
+    second: trap_animation_51
+  - first:
+      213: -3804758069237369112
+    second: trap_animation_52
+  - first:
+      213: 4082657779440144602
+    second: trap_animation_53
+  - first:
+      213: -4301575917442865455
+    second: trap_animation_54
+  - first:
+      213: -8234007154079480876
+    second: trap_animation_55
+  - first:
+      213: -5641816661257263991
+    second: trap_animation_56
+  - first:
+      213: -2077464138820555203
+    second: trap_animation_57
+  - first:
+      213: 5504216558167386018
+    second: trap_animation_58
+  - first:
+      213: 3615348436892379197
+    second: trap_animation_59
+  - first:
+      213: -5676272720943082267
+    second: trap_animation_60
+  - first:
+      213: 3815017995084081092
+    second: trap_animation_61
+  - first:
+      213: 9047429698204461729
+    second: trap_animation_62
+  - first:
+      213: 6773109738297377222
+    second: trap_animation_63
+  - first:
+      213: 4150934917270331395
+    second: trap_animation_64
+  - first:
+      213: 6141870671894017715
+    second: trap_animation_65
+  - first:
+      213: 8512429416836302053
+    second: trap_animation_66
+  - first:
+      213: -7189784123297485869
+    second: trap_animation_67
+  - first:
+      213: 8805440667057559448
+    second: trap_animation_68
+  - first:
+      213: 3961073894594198956
+    second: trap_animation_69
+  - first:
+      213: -8101888508888099801
+    second: trap_animation_70
+  - first:
+      213: -2733522446891538280
+    second: trap_animation_71
+  - first:
+      213: -6193987723930800913
+    second: trap_animation_72
+  - first:
+      213: -8974701610431864580
+    second: trap_animation_73
+  - first:
+      213: -529253269754908687
+    second: trap_animation_74
+  - first:
+      213: -2046072623833945605
+    second: trap_animation_75
+  - first:
+      213: 815831139453694917
+    second: trap_animation_76
+  - first:
+      213: 4269204268280933970
+    second: trap_animation_77
+  - first:
+      213: -2342761774098683909
+    second: trap_animation_78
+  - first:
+      213: 1580789953481479559
+    second: trap_animation_79
+  - first:
+      213: 2192782746588930913
+    second: trap_animation_80
+  - first:
+      213: -4586845125878876294
+    second: trap_animation_81
+  - first:
+      213: -3595293789447213658
+    second: trap_animation_82
+  - first:
+      213: 4174061329851274876
+    second: trap_animation_83
+  - first:
+      213: 7338761621046795049
+    second: trap_animation_84
+  - first:
+      213: 7614402626560073991
+    second: trap_animation_85
+  - first:
+      213: 8074008414057668978
+    second: trap_animation_86
+  - first:
+      213: 1188020536394697843
+    second: trap_animation_87
+  - first:
+      213: -6569583744886648444
+    second: trap_animation_88
+  - first:
+      213: 682643272294819662
+    second: trap_animation_89
+  - first:
+      213: -5637912457619309623
+    second: trap_animation_90
+  - first:
+      213: -158462351748771911
+    second: trap_animation_91
+  - first:
+      213: -1516182031911368755
+    second: trap_animation_92
+  - first:
+      213: 4968785379596200875
+    second: trap_animation_93
+  - first:
+      213: -1042497458547266292
+    second: trap_animation_94
+  - first:
+      213: 4577013940979970818
+    second: trap_animation_95
+  - first:
+      213: 7929122243608511086
+    second: trap_animation_96
+  - first:
+      213: -154842375719404168
+    second: trap_animation_97
+  - first:
+      213: -8261595902836389525
+    second: trap_animation_98
+  - first:
+      213: -5255923459355465233
+    second: trap_animation_99
+  - first:
+      213: 6433882971425968455
+    second: trap_animation_100
+  - first:
+      213: 4884588175833961359
+    second: trap_animation_101
+  - first:
+      213: 1591105975290183694
+    second: trap_animation_102
+  - first:
+      213: 8226265026591615835
+    second: trap_animation_103
+  - first:
+      213: 7195977539927234504
+    second: trap_animation_104
+  - first:
+      213: 4537473947711863905
+    second: trap_animation_105
+  - first:
+      213: -4454904681854304591
+    second: trap_animation_106
+  - first:
+      213: 8968327034883806555
+    second: trap_animation_107
+  - first:
+      213: 3308433318707008676
+    second: trap_animation_108
+  - first:
+      213: -2033256434240201503
+    second: trap_animation_109
+  - first:
+      213: 4967213697368967320
+    second: trap_animation_110
+  - first:
+      213: 8362624895619373938
+    second: trap_animation_111
+  - first:
+      213: -5020208123292048491
+    second: trap_animation_112
+  - first:
+      213: -4020740142564011750
+    second: trap_animation_113
+  - first:
+      213: -2034317221566707173
+    second: trap_animation_114
+  - first:
+      213: 3432206569314292253
+    second: trap_animation_115
+  - first:
+      213: 1561712069638762625
+    second: trap_animation_116
+  - first:
+      213: -3714686897070760437
+    second: trap_animation_117
+  - first:
+      213: -4555938469363509430
+    second: trap_animation_118
+  - first:
+      213: 8915977149486781487
+    second: trap_animation_119
+  - first:
+      213: 2375628011204802684
+    second: trap_animation_120
+  - first:
+      213: -4165768794001228790
+    second: trap_animation_121
+  - first:
+      213: -4645730902125646868
+    second: trap_animation_122
+  - first:
+      213: 45334442905438153
+    second: trap_animation_123
+  - first:
+      213: 1981970976445625834
+    second: trap_animation_124
+  - first:
+      213: -9161072487437954590
+    second: trap_animation_125
+  - first:
+      213: -2017810538432634519
+    second: trap_animation_126
+  - first:
+      213: -8152807775577518923
+    second: trap_animation_127
+  - first:
+      213: 4739656973984243983
+    second: trap_animation_128
+  - first:
+      213: 5931442369244537154
+    second: trap_animation_129
+  - first:
+      213: -1901569657370694115
+    second: trap_animation_130
+  - first:
+      213: -4637710666438504175
+    second: trap_animation_131
+  - first:
+      213: 5713973061806235853
+    second: trap_animation_132
+  - first:
+      213: -882982392889641026
+    second: trap_animation_133
+  - first:
+      213: 8204432440310144944
+    second: trap_animation_134
+  - first:
+      213: 3646303307852719219
+    second: trap_animation_135
+  - first:
+      213: -1352277543445873780
+    second: trap_animation_136
+  - first:
+      213: -4994281415004020185
+    second: trap_animation_137
+  - first:
+      213: 8680263433081395324
+    second: trap_animation_138
+  - first:
+      213: 3678359460228068981
+    second: trap_animation_139
+  - first:
+      213: 1540533209385748780
+    second: trap_animation_140
+  - first:
+      213: -6473103137014227014
+    second: trap_animation_141
+  - first:
+      213: -8726852853002023474
+    second: trap_animation_142
+  - first:
+      213: 792971986279403245
+    second: trap_animation_143
+  - first:
+      213: 8501640848225300026
+    second: trap_animation_144
+  - first:
+      213: 3325606784273488779
+    second: trap_animation_145
+  - first:
+      213: 854058638468972679
+    second: trap_animation_146
+  - first:
+      213: -3154366264482841095
+    second: trap_animation_147
+  - first:
+      213: -6285557456609509284
+    second: trap_animation_148
+  - first:
+      213: 6229218723109698649
+    second: trap_animation_149
+  - first:
+      213: 1715961016023935947
+    second: trap_animation_150
+  - first:
+      213: -613756626361904586
+    second: trap_animation_151
+  - first:
+      213: -2063571962366037285
+    second: trap_animation_152
+  - first:
+      213: 1334886984936527881
+    second: trap_animation_153
+  - first:
+      213: 923167557513816137
+    second: trap_animation_154
+  - first:
+      213: -2682106038567230744
+    second: trap_animation_155
+  - first:
+      213: -2440591967497629289
+    second: trap_animation_156
+  - first:
+      213: -4770844926737443954
+    second: trap_animation_157
+  - first:
+      213: -7073795872021033668
+    second: trap_animation_158
+  - first:
+      213: -1021632990051516324
+    second: trap_animation_159
+  - first:
+      213: -552776821838730492
+    second: trap_animation_160
+  - first:
+      213: -6519656169509820566
+    second: trap_animation_161
+  - first:
+      213: 2348182345621669988
+    second: trap_animation_162
+  - first:
+      213: -8063351993457178955
+    second: trap_animation_163
+  - first:
+      213: 378050627137814470
+    second: trap_animation_164
+  - first:
+      213: 5106430035464710065
+    second: trap_animation_165
+  - first:
+      213: 8218569713048394245
+    second: trap_animation_166
+  - first:
+      213: -8661020174687531161
+    second: trap_animation_167
+  - first:
+      213: 1131130181077726743
+    second: trap_animation_168
+  - first:
+      213: 5094733599769497305
+    second: trap_animation_169
+  - first:
+      213: 4688526861701729696
+    second: trap_animation_170
+  - first:
+      213: 7982080960039095802
+    second: trap_animation_171
+  - first:
+      213: -6219224597169842389
+    second: trap_animation_172
+  - first:
+      213: 4512359239763895046
+    second: trap_animation_173
+  - first:
+      213: 296591727616523810
+    second: trap_animation_174
+  - first:
+      213: -5337475813920928328
+    second: trap_animation_175
+  - first:
+      213: 14190087358084149
+    second: trap_animation_176
+  - first:
+      213: -1838357754896279363
+    second: trap_animation_177
+  - first:
+      213: -4184937339151031691
+    second: trap_animation_178
+  - first:
+      213: -1368495137107719580
+    second: trap_animation_179
+  - first:
+      213: 773213972939125439
+    second: trap_animation_180
+  - first:
+      213: 6237908259809631077
+    second: trap_animation_181
+  - first:
+      213: -229306121154113837
+    second: trap_animation_182
+  - first:
+      213: -7086833856969493848
+    second: trap_animation_183
+  - first:
+      213: 2791151254876284241
+    second: trap_animation_184
+  - first:
+      213: -3418231769452463947
+    second: trap_animation_185
+  - first:
+      213: 429803754103114672
+    second: trap_animation_186
+  - first:
+      213: 2747387923145224471
+    second: trap_animation_187
+  - first:
+      213: 6521257697227413952
+    second: trap_animation_188
+  - first:
+      213: 5106359170499909490
+    second: trap_animation_189
+  - first:
+      213: -2201553159787711428
+    second: trap_animation_190
+  - first:
+      213: 1046589424519394253
+    second: trap_animation_191
+  - first:
+      213: 2954620257992598105
+    second: trap_animation_192
+  - first:
+      213: 8295894399116606196
+    second: trap_animation_193
+  - first:
+      213: 6701957037758242998
+    second: trap_animation_194
+  - first:
+      213: 5081257606836017910
+    second: trap_animation_195
+  - first:
+      213: -8667511366725474775
+    second: trap_animation_196
+  - first:
+      213: -5183127331315964479
+    second: trap_animation_197
+  - first:
+      213: -1754887927296349518
+    second: trap_animation_198
+  - first:
+      213: -7497888620953556603
+    second: trap_animation_199
+  - first:
+      213: 2070431025431592904
+    second: trap_animation_200
+  - first:
+      213: -743319971894078910
+    second: trap_animation_201
+  - first:
+      213: -6843690725232005857
+    second: trap_animation_202
+  - first:
+      213: 2005844230539326276
+    second: trap_animation_203
+  - first:
+      213: 5202175318402076650
+    second: trap_animation_204
+  - first:
+      213: 8339366942395177786
+    second: trap_animation_205
+  - first:
+      213: -4352227874722131827
+    second: trap_animation_206
+  - first:
+      213: 7712037855771927202
+    second: trap_animation_207
+  - first:
+      213: -1294672533149486922
+    second: trap_animation_208
+  - first:
+      213: -6217875873646125173
+    second: trap_animation_209
+  - first:
+      213: 7108459369335223737
+    second: trap_animation_210
+  - first:
+      213: -8656430636944646493
+    second: trap_animation_211
+  - first:
+      213: 7206854052990796580
+    second: trap_animation_212
+  - first:
+      213: -3889770156536877057
+    second: trap_animation_213
+  - first:
+      213: -1253908645637913177
+    second: trap_animation_214
+  - first:
+      213: -861859844046109472
+    second: trap_animation_215
+  - first:
+      213: -6414113500992027848
+    second: trap_animation_216
+  - first:
+      213: 1851137634524130672
+    second: trap_animation_217
+  - first:
+      213: 4737115807455660199
+    second: trap_animation_218
+  - first:
+      213: 1475499405512157705
+    second: trap_animation_219
+  - first:
+      213: -279644927462006928
+    second: trap_animation_220
+  - first:
+      213: 5115916656541232803
+    second: trap_animation_221
+  - first:
+      213: 8037977147989011078
+    second: trap_animation_222
+  - first:
+      213: 4232181977769601914
+    second: trap_animation_223
+  - first:
+      213: 3916071278119638364
+    second: trap_animation_224
+  - first:
+      213: 9196946179016066047
+    second: trap_animation_225
+  - first:
+      213: -8534326928221075842
+    second: trap_animation_226
+  - first:
+      213: -7427556848909315303
+    second: trap_animation_227
+  - first:
+      213: 2229457449406351433
+    second: trap_animation_228
+  - first:
+      213: -1716908366447321947
+    second: trap_animation_229
+  - first:
+      213: -4488856723403191792
+    second: trap_animation_230
+  - first:
+      213: 4638504673773142490
+    second: trap_animation_231
+  - first:
+      213: 7371887919844720708
+    second: trap_animation_232
+  - first:
+      213: 7823627548501983209
+    second: trap_animation_233
+  - first:
+      213: -7436713565810389002
+    second: trap_animation_234
+  - first:
+      213: -7589470825613252027
+    second: trap_animation_235
+  - first:
+      213: -6550914914088100585
+    second: trap_animation_236
+  - first:
+      213: 317323438033712305
+    second: trap_animation_237
+  - first:
+      213: 8225050487183835883
+    second: trap_animation_238
+  - first:
+      213: 5780218458487915454
+    second: trap_animation_239
+  - first:
+      213: 1461257696708043765
+    second: trap_animation_240
+  - first:
+      213: 9220869343755128774
+    second: trap_animation_241
+  - first:
+      213: 5290079379629856885
+    second: trap_animation_242
+  - first:
+      213: 6149467882478093484
+    second: trap_animation_243
+  - first:
+      213: 2215657067353722196
+    second: trap_animation_244
+  - first:
+      213: 2832062076076674349
+    second: trap_animation_245
+  - first:
+      213: 168077916831667515
+    second: trap_animation_246
+  - first:
+      213: 1696988902836750558
+    second: trap_animation_247
+  - first:
+      213: 9164272623655686849
+    second: trap_animation_248
+  - first:
+      213: -5616600302837112740
+    second: trap_animation_249
+  - first:
+      213: -2711229625864563343
+    second: trap_animation_250
+  - first:
+      213: 3390905759381505167
+    second: trap_animation_251
+  - first:
+      213: 6434412517193759008
+    second: trap_animation_252
+  - first:
+      213: -7598377257306459945
+    second: trap_animation_253
+  - first:
+      213: -7601450361731648129
+    second: trap_animation_254
+  - first:
+      213: -9093872425379682173
+    second: trap_animation_255
+  - first:
+      213: 8265500039821458705
+    second: trap_animation_256
+  - first:
+      213: -7098869641245344851
+    second: trap_animation_257
+  - first:
+      213: -7184780101096916694
+    second: trap_animation_258
+  - first:
+      213: -8624111176038550611
+    second: trap_animation_259
+  - first:
+      213: -9168566563409353294
+    second: trap_animation_260
+  - first:
+      213: 3536528299168016744
+    second: trap_animation_261
+  - first:
+      213: 7294891031809863715
+    second: trap_animation_262
+  - first:
+      213: -2942476667236312596
+    second: trap_animation_263
+  - first:
+      213: 2682262348140709727
+    second: trap_animation_264
+  - first:
+      213: -1266463793185103594
+    second: trap_animation_265
+  - first:
+      213: 7652542887775502220
+    second: trap_animation_266
+  - first:
+      213: 2655727221520144445
+    second: trap_animation_267
+  - first:
+      213: 7367256182312866663
+    second: trap_animation_268
+  - first:
+      213: 2352884388921662890
+    second: trap_animation_269
+  - first:
+      213: 6898004954918135732
+    second: trap_animation_270
+  - first:
+      213: 8191746563713949483
+    second: trap_animation_271
+  - first:
+      213: -4101578925707289216
+    second: trap_animation_272
+  - first:
+      213: 1807726611399394662
+    second: trap_animation_273
+  - first:
+      213: 6063607825978593051
+    second: trap_animation_274
+  - first:
+      213: -2478286683546372998
+    second: trap_animation_275
+  - first:
+      213: 3315066018320549511
+    second: trap_animation_276
+  - first:
+      213: -9111693693232777832
+    second: trap_animation_277
+  - first:
+      213: -1356796393848524528
+    second: trap_animation_278
+  - first:
+      213: -6748159380547245390
+    second: trap_animation_279
+  - first:
+      213: 7861161433877957128
+    second: trap_animation_280
+  - first:
+      213: -3247546528299222836
+    second: trap_animation_281
+  - first:
+      213: -162531779469240223
+    second: trap_animation_282
+  - first:
+      213: 4458627079294212818
+    second: trap_animation_283
+  - first:
+      213: 6270863351125727997
+    second: trap_animation_284
+  - first:
+      213: 8569577499539310407
+    second: trap_animation_285
+  - first:
+      213: 5601746538323810007
+    second: trap_animation_286
+  - first:
+      213: -8326117388234601990
+    second: trap_animation_287
+  - first:
+      213: 334568475287338540
+    second: trap_animation_288
+  - first:
+      213: -7210561224677286606
+    second: trap_animation_289
+  - first:
+      213: 8221806270750222002
+    second: trap_animation_290
+  - first:
+      213: 3820821489349129086
+    second: trap_animation_291
+  - first:
+      213: 3315036329392822692
+    second: trap_animation_292
+  - first:
+      213: -6994771452242258866
+    second: trap_animation_293
+  - first:
+      213: 8940748013585501780
+    second: trap_animation_294
+  - first:
+      213: 5775929896764912021
+    second: trap_animation_295
+  - first:
+      213: 1221322940825461614
+    second: trap_animation_296
+  - first:
+      213: -5597132256589374649
+    second: trap_animation_297
+  - first:
+      213: 1335686352911364063
+    second: trap_animation_298
+  - first:
+      213: -1359515416987871855
+    second: trap_animation_299
+  - first:
+      213: -328260869306306920
+    second: trap_animation_300
+  - first:
+      213: -5243065837803478505
+    second: trap_animation_301
+  - first:
+      213: -39708475501451895
+    second: trap_animation_302
+  - first:
+      213: -4349766942464300434
+    second: trap_animation_303
+  - first:
+      213: -7228872493962406863
+    second: trap_animation_304
+  - first:
+      213: 2640639704949372587
+    second: trap_animation_305
+  - first:
+      213: -1581251212772936732
+    second: trap_animation_306
+  - first:
+      213: -647170371220790651
+    second: trap_animation_307
+  - first:
+      213: 4541204881677928850
+    second: trap_animation_308
+  - first:
+      213: 8956266701911595436
+    second: trap_animation_309
+  - first:
+      213: -2006149426452427183
+    second: trap_animation_310
+  - first:
+      213: -6377760106074909830
+    second: trap_animation_311
+  - first:
+      213: 3030947684312334754
+    second: trap_animation_312
+  - first:
+      213: 5736526001717274981
+    second: trap_animation_313
+  - first:
+      213: -7162451443924807485
+    second: trap_animation_314
+  - first:
+      213: 8140776487217070659
+    second: trap_animation_315
+  - first:
+      213: -7235549694238601468
+    second: trap_animation_316
+  - first:
+      213: 3639865664703517955
+    second: trap_animation_317
+  - first:
+      213: 10868049453026045
+    second: trap_animation_318
+  - first:
+      213: -4742400347781759841
+    second: trap_animation_319
+  - first:
+      213: 1654606509384565514
+    second: trap_animation_320
+  - first:
+      213: 2991754907001356618
+    second: trap_animation_321
+  - first:
+      213: -6166961271435919401
+    second: trap_animation_322
+  - first:
+      213: 2432136623407522635
+    second: trap_animation_323
+  - first:
+      213: -5141209290144964116
+    second: trap_animation_324
+  - first:
+      213: -2132216529164701919
+    second: trap_animation_325
+  - first:
+      213: -3105772697216335464
+    second: trap_animation_326
+  - first:
+      213: 7217293479681325982
+    second: trap_animation_327
+  - first:
+      213: 1901234673658499820
+    second: trap_animation_328
+  - first:
+      213: -6602449566194989146
+    second: trap_animation_329
+  - first:
+      213: 1934212160787222278
+    second: trap_animation_330
+  - first:
+      213: -115914467805643013
+    second: trap_animation_331
+  - first:
+      213: 4886095741191322107
+    second: trap_animation_332
+  - first:
+      213: 5313647316647103176
+    second: trap_animation_333
+  - first:
+      213: 708468230910520289
+    second: trap_animation_334
+  - first:
+      213: -4543922670531672392
+    second: trap_animation_335
+  - first:
+      213: 1591527444876979867
+    second: trap_animation_336
+  - first:
+      213: 32561071920400374
+    second: trap_animation_337
+  - first:
+      213: -1644961527786722562
+    second: trap_animation_338
+  - first:
+      213: 5449452560997202013
+    second: trap_animation_339
+  - first:
+      213: 8010315830731275671
+    second: trap_animation_340
+  - first:
+      213: 6487790099220025389
+    second: trap_animation_341
+  - first:
+      213: 4663060099633933635
+    second: trap_animation_342
+  - first:
+      213: 1097322818106554542
+    second: trap_animation_343
+  - first:
+      213: -4706440825023972818
+    second: trap_animation_344
+  - first:
+      213: -2748591113618736185
+    second: trap_animation_345
+  - first:
+      213: 6117717237795853695
+    second: trap_animation_346
+  - first:
+      213: -4143677241643705495
+    second: trap_animation_347
+  - first:
+      213: 3777984695550435427
+    second: trap_animation_348
+  - first:
+      213: -4825602816847228563
+    second: trap_animation_349
+  - first:
+      213: 9073988196268136444
+    second: trap_animation_350
+  - first:
+      213: 3148450205488483590
+    second: trap_animation_351
+  - first:
+      213: -7118483713716829725
+    second: trap_animation_352
+  - first:
+      213: -616900217372794198
+    second: trap_animation_353
+  - first:
+      213: -5042490525240090554
+    second: trap_animation_354
+  - first:
+      213: 4481911998950038813
+    second: trap_animation_355
+  - first:
+      213: -7607676411349745335
+    second: trap_animation_356
+  - first:
+      213: 5106971906600893680
+    second: trap_animation_357
+  - first:
+      213: -6600068116684820352
+    second: trap_animation_358
+  - first:
+      213: 3291942916181242963
+    second: trap_animation_359
+  - first:
+      213: 3290419528880619426
+    second: trap_animation_360
+  - first:
+      213: 6765416911614468349
+    second: trap_animation_361
+  - first:
+      213: -2675266037883804549
+    second: trap_animation_362
+  - first:
+      213: -5646568253572678797
+    second: trap_animation_363
+  - first:
+      213: -5962006496821554973
+    second: trap_animation_364
+  - first:
+      213: 2932249175438528690
+    second: trap_animation_365
+  - first:
+      213: 1018161405329918814
+    second: trap_animation_366
+  - first:
+      213: 1474911490155762405
+    second: trap_animation_367
+  - first:
+      213: 8177330084174288023
+    second: trap_animation_368
+  - first:
+      213: -7138403359236706477
+    second: trap_animation_369
+  - first:
+      213: -6109220711894938923
+    second: trap_animation_370
+  - first:
+      213: 5137133377509546529
+    second: trap_animation_371
+  - first:
+      213: 5982808073899720049
+    second: trap_animation_372
+  - first:
+      213: -658758637909824449
+    second: trap_animation_373
+  - first:
+      213: -9191768912072788005
+    second: trap_animation_374
+  - first:
+      213: -3986243306482789606
+    second: trap_animation_375
+  - first:
+      213: -367339357878959130
+    second: trap_animation_376
+  - first:
+      213: 2494526544466246629
+    second: trap_animation_377
+  - first:
+      213: -3916868932357411166
+    second: trap_animation_378
+  - first:
+      213: -288297883913773602
+    second: trap_animation_379
+  - first:
+      213: -1641177261371813631
+    second: trap_animation_380
+  - first:
+      213: 3073477917154870798
+    second: trap_animation_381
+  - first:
+      213: 2698333571540102713
+    second: trap_animation_382
+  - first:
+      213: -7337254266547215855
+    second: trap_animation_383
+  - first:
+      213: -294792663776410154
+    second: trap_animation_384
+  - first:
+      213: -1651955590089016840
+    second: trap_animation_385
+  - first:
+      213: -4329958076813803446
+    second: trap_animation_386
+  - first:
+      213: -7783485430591913605
+    second: trap_animation_387
+  - first:
+      213: 8612850877475693591
+    second: trap_animation_388
+  - first:
+      213: 753026612408688597
+    second: trap_animation_389
+  - first:
+      213: 5570000784329620799
+    second: trap_animation_390
+  - first:
+      213: 9196617046732402493
+    second: trap_animation_391
+  - first:
+      213: 6971829652337041713
+    second: trap_animation_392
+  - first:
+      213: -5379335692520893887
+    second: trap_animation_393
+  - first:
+      213: -5510041996574692727
+    second: trap_animation_394
+  - first:
+      213: 1039718526359993348
+    second: trap_animation_395
+  - first:
+      213: 3155188358077107377
+    second: trap_animation_396
+  - first:
+      213: -6278367916156993354
+    second: trap_animation_397
+  - first:
+      213: -8267845718747503668
+    second: trap_animation_398
+  - first:
+      213: 3591134328928562472
+    second: trap_animation_399
+  - first:
+      213: 1518928020060494411
+    second: trap_animation_400
+  - first:
+      213: -4078411002028447695
+    second: trap_animation_401
+  - first:
+      213: 1080959385805766950
+    second: trap_animation_402
+  - first:
+      213: -3131426557880923716
+    second: trap_animation_403
+  - first:
+      213: 4457905867390399677
+    second: trap_animation_404
+  - first:
+      213: -4633213468822315466
+    second: trap_animation_405
+  - first:
+      213: -3753733738513367252
+    second: trap_animation_406
+  - first:
+      213: -9173329275147688741
+    second: trap_animation_407
+  - first:
+      213: -1381436289069812533
+    second: trap_animation_408
+  - first:
+      213: 8086780719670887398
+    second: trap_animation_409
+  - first:
+      213: 3770357785567373351
+    second: trap_animation_410
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: trap_animation_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b943501d179c3141ba33b9cac9a0faa
+      internalID: 754959791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80ada7205170df45b27fbb4fa02350b
+      internalID: 728074280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fa9fd449285c6a4c869947abac095c8
+      internalID: 2059545988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443badd97101ab640bfeb7b9ed357ad0
+      internalID: 1119125022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fc5fd6f6c39c2459c2cd43aab679fa
+      internalID: -518182652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e526ed3b66c0048a239e562a27e1bd
+      internalID: 387588595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de46f3c356e0cef44bafc8c9d9e211b3
+      internalID: -190926791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4121278a98d0b1458cac28c3d9134f4
+      internalID: -92894597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_0_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5e64921e6e29247a9f980e370dfab4
+      internalID: -1629779886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247fc9bd4f126384eb3227b883ca4723
+      internalID: -2113893152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98446ed751bd9fd4f9d58aa964901a56
+      internalID: 801055943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ea8999e8082004685bcd9d7ea90ee2
+      internalID: 1437918789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d9169701c57ace4cafbcfec8add307c
+      internalID: -1848549307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0423ad2ca3709cc40a1c3487813badc6
+      internalID: -241914829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac597fb24f95ea043a2f8f7861baa409
+      internalID: 1018297870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3bf9193c7a9e694ca0fae32243dcd71
+      internalID: -1283723594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 840a0d9fc577bf2438a11173731c0509
+      internalID: 581664673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_1_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 368
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1c385c466df5a469dff9185c6adbc3
+      internalID: -1613878014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f403633bd4b9f4d8ebe1fc1623375c
+      internalID: 2019788973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbe057098db6b24caaf88ee70dc44f6
+      internalID: -1789087997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbeee0f68739923459921ecd6b392c4c
+      internalID: -372011122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dde5f38f8e9f4246b90ac7e18b2effd
+      internalID: 247842292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdc2bc458a347c49842eb6d30352d85
+      internalID: 1692213049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7314c0a53012e47a4a12bee99239b6
+      internalID: -1489969889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9279ed7a184ab439764b75d6c20775
+      internalID: 1701254625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31828950b52ab7c4093cc39d6b8aed13
+      internalID: 1400109216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_2_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 352
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09ff8f49afaaa3499cdfedd4533f51e
+      internalID: -1966378241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9051dfb88ce4ad43aefb070bd93530a
+      internalID: -596559743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1ae4b32fc2036d479717bf6f97bcecc
+      internalID: 713004864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f470da7f0b06ca449fa6e1fcae590b1
+      internalID: 84014844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e047183b0c61914990b444f2f70b871
+      internalID: 1337131751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd17e967eb9ada46a6baf27dc99a253
+      internalID: -1618190485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea72964d13a3b645af4501a0ad7276d
+      internalID: -1659176155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de84f3d01c3ffc479296dd0a2edcfad
+      internalID: -376614847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac4494f8c0260e499bfb327d1a4a7c5
+      internalID: -180847214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_3_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 336
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb72d0c97d038f458ff66da62dd7979
+      internalID: -2142767823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3622368569c8384bbcbdc3f9a577c06
+      internalID: 1090884495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff11252d41be8d4ea340c26c97ad2ec
+      internalID: 1141894642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768b58aa0f1eb6a42849318550c47d57
+      internalID: -247047754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec697e820ff95d4eb3f8f6dd089e41b
+      internalID: 283618054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72899137a0ae5240a707ca780b237f4
+      internalID: 972753611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4962597bf784d0d419afecea8be38d5c
+      internalID: 740979516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27b0abaf41b81b64a8e6a75aa30c25bb
+      internalID: -2145320211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b981822bebaed40b82d52c7b5ad525
+      internalID: 1696881925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_4_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 591e27e157e2e2c439f6e21580733097
+      internalID: 1043098594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a757493d670145f4a9f06a0f9005c45c
+      internalID: -713323582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb14eee4dc04b32468658e6ecbfa1e48
+      internalID: 704246856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4917e767d68d248a27a8a52cdd4eb1
+      internalID: 669289576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a6eb9d77751c94993244026e4e66fe
+      internalID: -878850368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c297acb33e60464c9557d8caae9fdfe
+      internalID: 1753367318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febdcd23aa1fce74781c5194363e0cbe
+      internalID: 1545814377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358d8482ed220b64aaa1b785fcb9c47d
+      internalID: 264235051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6621bb2568371745a9ca8b5efec7f32
+      internalID: 1081712100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_5_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57cf285075481d4691b372eda5f1a26
+      internalID: -1446572769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ee8dfa0f384c14196582f569e82c88
+      internalID: 2007135437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e301d0d8aee9504fa535feb2f45d8d1
+      internalID: 1137102478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201060d8983086942adf571143a938a2
+      internalID: -1426786534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ff495b26f73ed4394f58b26dd9d27b
+      internalID: 1989783758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e545b0caeae7d44883979ed66284d19
+      internalID: -44785880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c06deeec28686d4a8b5f1aeebe00b09
+      internalID: -1298525861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad3b1ca5ee2da140b0f40c312b2792d
+      internalID: 581576987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d37f3c59715d1bb4fb3f8f98004f46fb
+      internalID: 2086281654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_6_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e92630b73826a449bb415f665d41f4
+      internalID: 500297785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30e3f0162d3c504cbbfc1d2bd246b5d
+      internalID: 949868138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 902dcee041e93414ca8d239a0fe0e750
+      internalID: 1987959052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d351a67906b1e684aaa7f36dc2386f26
+      internalID: -706286163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e740c967312c8ec44808203ae0f1869f
+      internalID: -1677537023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77234d05750944848bd9528154719690
+      internalID: -604351807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c777f13ee0708c4fb6368ffd2e6004d
+      internalID: 688800898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f648774d7ebc966468d40bedf9591d11
+      internalID: -710186383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e23eac6266c5247a3db6fc0b4e43e5
+      internalID: -452278137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_7_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa391ea828216045a18454ac225df61
+      internalID: -383581424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f21b50df404c37f4ab2ef7a8b0399c2d
+      internalID: 1634363557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa0f452d22c20e4fb6abca7dc3925ce
+      internalID: 16701747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b0c086bb62b6044e9efe957d3ad4548
+      internalID: 1619405226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9dde3534fe9be4a84fb6b83b19efc0
+      internalID: 1623928508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec45d86fe0e58c428bf3370c8fc2cb8
+      internalID: -1756521223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8cefb472788b34c91b480ea857c2f1
+      internalID: -340916176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4380d672d361f8141a9433f7473b9aad
+      internalID: -1691827251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86aa878b297d8a40ae2dfd9bb6f0901
+      internalID: 162724880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_8_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d636800b581af4d8637beebbb55233
+      internalID: 29946093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55d5469dbdcde1429efb67e8ca7009e
+      internalID: -494597252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5370c48c6a10f3d49b05f1a7ed6d2b28
+      internalID: 1477730803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a79c281b2c54414488504a5293f25ed
+      internalID: -1936801429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 068d7b46ea7dcfa48b29569f67fa6da9
+      internalID: 1850466563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43feb2a15ebf75b4a8ce294a86b5393c
+      internalID: 1040069728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1830a648c9fece5429aef8396a1e7396
+      internalID: 1125788545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e9e10c62acbfb143bd7ed9e4713efaa
+      internalID: -1102190467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0edefef6674e2b4484c8e65d94ed6bd
+      internalID: -358583650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_9_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9efbe72ee2add0b44891cbd305406866
+      internalID: 604934612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49908b9ff537f6a4d9c3cb739495cf01
+      internalID: 1983187819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25da056e76bf83a4787d583051817b24
+      internalID: -2029553082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d6bd38ff578634888e6b774e2b845f
+      internalID: 450009884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ffb48fe7aa0a44bbec06fda4b3ad1b
+      internalID: 906739070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ffa939539aa86e4087208668e5f18c2
+      internalID: 1640913914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3032fd092adecb6438536f39186e4db1
+      internalID: 147367843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5303b2e0cd743140bc732bbcf1d795d
+      internalID: -1142267061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6357e244f92c54399f557786bd44dc
+      internalID: 1502107250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_10_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cef66591898dc943a41655741255351
+      internalID: -266173452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50eb2cceef2bbf543a282a0603ef92ae
+      internalID: 1046500411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e685963ee4bf84694b94e73eba9e4b
+      internalID: -1511237332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e06132b736b4d4a8a66e7e4469ca0c
+      internalID: -2051628982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c5a7ca6b14b5a499321f0840088366
+      internalID: -1989023048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 321d6a70a5ce010409f777f128b4ff95
+      internalID: 1919277976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95359fc488beef7409920373ca6983ac
+      internalID: -609463288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3c57806e0c8324e97fdc6f68ce56a7
+      internalID: 1465841027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df2a37b7b602eb48a89eff9b6c5253c
+      internalID: -1253357947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_11_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64bf263caf776f34b939bbdcf55f4337
+      internalID: -509919614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e71e84ba7bfc404e9e703f495acc32f
+      internalID: 395706112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c440964a054522449413ba2945094ab
+      internalID: -2029128908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7480b4fcf32b0e04d97050cb00f029a3
+      internalID: 1709543271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e540ab05376b73f4a9de02a446a88544
+      internalID: 1846295696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26fbb8efa0caa57438df5c927d0e7214
+      internalID: -1223528244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 589fa87f911446d4b8110b8c89fc5321
+      internalID: 2014150759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ffb78764ae8fa49ab6ca26cfc607b8
+      internalID: 2104210927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fa60681061b53478b1f1700ce2e122
+      internalID: -1763719003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_12_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f950dbb2e0af82418e4dbd0d5ac9744
+      internalID: -1002591798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185a72f643cd9bf4d951dc2d38ee07af
+      internalID: 1426865181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396f97b8c210b104d8c829a0c80edbb3
+      internalID: 363134327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2649623e5ed914d9e22f5ee9764162
+      internalID: -1425349720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59eb0bb1edaac9f4c9db16cd3fcffddb
+      internalID: -1198398879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6991a14be0fdf78429ce1fc0639c43b0
+      internalID: 136912725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944ee35090ce22e40b611e1b728deb8d
+      internalID: 1056976255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95e7a5e676e70a4bab4844b3daf3ab7
+      internalID: -77248638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a59bc7f42d657734f85b78eb8e8af2fa
+      internalID: 807099887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_13_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b370d4cf6b30224478c360e3ec09bc8f
+      internalID: -157327153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 873d8d74d77e92747bbed0344682795c
+      internalID: 742249588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b65b848cb41cd64199fff7b905c7ba2
+      internalID: -2141545570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce960b7b51ef9334cb77052aa0321e08
+      internalID: 230911448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676abe7c9a3d1b94ba69c4a984d8c435
+      internalID: 2002929405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e8af32c845b5545b058609f6a4dba0
+      internalID: 79444678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362007b460df320498146391a92d9a40
+      internalID: -1021633199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293cfe8a1cdc2204787684ac6131e66f
+      internalID: 478031735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0093c4a76d587684da9139f6e4da2290
+      internalID: 570813125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_14_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7407d1dd66572ea4ea7e7b73cc036932
+      internalID: -332083786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d649c03a01b0e489c8fe4ac766f698
+      internalID: -639413584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2be5e21189e7c849bfe70bf9b18f5ec
+      internalID: 1252319896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c3482f1cac20b479ab47f92d7c5e92
+      internalID: -1965136278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d0e5c313580dd45b38248e1e9fc578
+      internalID: 309793843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5edb6235d9ad694e8b7bee1da4aaab6
+      internalID: 1450319674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3ffc92ee38c4a418a930285f4cef2f
+      internalID: -697980305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e301d33c70448454b977d462b02c7fd9
+      internalID: 917579398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8307dc9053f485746b9dc30ac5426bf7
+      internalID: -1911083732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_15_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f6d0c03229aff14a87ed94a74bfefa7
+      internalID: -570449761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8882e918b224246afc8ed5f0435fc9
+      internalID: -942512592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fafe91bf59462c9498f9abc9d8cc54a8
+      internalID: 531690677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2ee45841383144d833d335e2fbdbaa
+      internalID: -2080858825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b5c71a3b5020f44ac4bb9b758e63ba
+      internalID: 429105202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eaf233ee25c1e24e909e0bcc4dadd49
+      internalID: -1223311880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4a0663f3d956a48ba9c135d083f11b
+      internalID: 976134535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 388057bd9d40fe7469aa07cbc33629f7
+      internalID: -210799420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811e61ef887144d49bfd45ee33b19513
+      internalID: 981427740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_16_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4fce0df562d284e9f63f97e1dfc567
+      internalID: -876658204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3b15fcfb23448488aee02943129ae4
+      internalID: 52976866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dffe905d95892b468b079ebd78682e6
+      internalID: 1341704019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b247dc9b12997ea4bb309cbd1dbf1304
+      internalID: 618763139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7dff6d62d565fc438c7460f3e252c45
+      internalID: 660325410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49c9f7da3a606fe4b9b4a10698823ae9
+      internalID: 987883427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d820ca15e6bf8054794e5304e75b31f0
+      internalID: 1705793433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d787aa3a7925684cb66529fb8fa712b
+      internalID: -181384974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd77eebe1b8516348bbf3011682fa2b9
+      internalID: 812878400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_17_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69eb68d40013004a8acff4798d6113b
+      internalID: -837349744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b575ea5c60fdb948a86abed732acaa3
+      internalID: 1247196226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 082d83372b07e62458950afad36f502f
+      internalID: 408150483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c9d2391ff9b9541bd52865813477a1
+      internalID: 686594567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d083949fbee26c479f26bbd5f0852a4
+      internalID: 688390625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fcebd1dfee43214ea1229118a2314fb
+      internalID: 477056829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b921a69e1c3d3409044f8f2d96b07c
+      internalID: -1345771623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58451cb827aaf8b4a90df1a3ac899193
+      internalID: -240542663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf53d31f2b812a4e8511797bbb0c314
+      internalID: 1364293377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_18_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486b5750629a5f14cac6d1087d6ba088
+      internalID: -277664589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5becd56c3c4604b40b7c6426cdc9bce0
+      internalID: 746882314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33a40014d2d242748989f8692d93e976
+      internalID: -105456700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f4f482fdc8f8a41a9cc45ccba9fdf2
+      internalID: -913378525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcb6e841d4701148a084449a657495d
+      internalID: -1358869803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 563d5b08690aefb4486f7d235b637b0d
+      internalID: 670884340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268b748f528e5c649bc2bb82b1c52d17
+      internalID: 1100362577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86316546fd3929f4eb788e8999c0288f
+      internalID: 1290083425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9031739b68bc5646b2d5638d2af86b7
+      internalID: -1022762735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_19_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66166f443c6be7c46b6d09c6e8b9ec75
+      internalID: -201034385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc7bdd81c038db4a87aea903cf62308
+      internalID: 1700725826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941c2ed84c1d6c4459af9de3fc598792
+      internalID: 983368865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8edadf6af48ddcc4898a5aee65430568
+      internalID: -1965535480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79a1ac40921f65408a30a8f216d46e3
+      internalID: -1076144784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80630fe6cc68d484ea255d641bf93e5d
+      internalID: 1114961320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08cb63146f0687843b11c28e2f826835
+      internalID: 1182815169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d22740753b4e5c4c8adf977ffd6e7db
+      internalID: -1168350719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f49b1c444c47a3c48a782d0067c591f1
+      internalID: -1950178895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_20_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368a1d73f06c5bc4ab9e57890084f599
+      internalID: 657105281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2c7a4dd7a9e8f4c856986ce282e2a5
+      internalID: -1084251290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e54e92aab964fa4093a6700cf091e16
+      internalID: 1026171648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075daa8610d51b14597ec610a7ece09c
+      internalID: -1029479424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12886fac6e19b744a9fecfe74dce1ab
+      internalID: 1868229131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8a1b9fa1b3cd04899aca38828d90b9
+      internalID: 2138165180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e073d196fe5e97478acb7f9e6317f98
+      internalID: -1496353121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ef373d97af4fa499b14758474803b0
+      internalID: 1677393714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: facc0318066a9be4ebf90980e26bae7b
+      internalID: -1271445725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_21_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506e7b39a74455448bf8e6319ae9a2bd
+      internalID: -1794926493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2e405e8cdf9a04ca98f4b7cbed61c7
+      internalID: -917123319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ddd7a06a9748624080bcfb6c5a4cfdb
+      internalID: 863959555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5dac1f1259c1242a5f2d6a2610cf25
+      internalID: 1642841391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d845f98b0ed7eac498024b04c47c8fe8
+      internalID: 2008062805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a64ac09eb5098d948a2b02ccd646a315
+      internalID: -1312751730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a45a66520da2bc45b0a5071f74de2d3
+      internalID: -246995973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7139c108fae835448b6e9737b2ae09f5
+      internalID: 1956807061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d455553da6df0594c9a9f537691e2c96
+      internalID: 1754291367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_22_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82883f442f4e30444a8de91fc56eb121
+      internalID: 1835593897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dadae7ca90d17546a4382bda1ff537e
+      internalID: -784897934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68c3de0c5f215e4d93d57e1e87205da
+      internalID: -1933786674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 774ab74203c40c548b48e8223b9ae38d
+      internalID: -1797420729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03751afce12121349b9887719eaaaab3
+      internalID: -915849138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8d824ad397699419b58d887e70fb2e
+      internalID: 406781423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8158e950c198cda479c3aff499395efe
+      internalID: 2031369636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21702238d5f961a4c836f3a640d4a5a0
+      internalID: -410405796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b246c878bbcee4caf51fa510880d21
+      internalID: 1548308733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_23_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28bf3e7c99c04b3469e319ec5c26f837
+      internalID: -1643120525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc05f8a49b062247a997763b31d40f3
+      internalID: -14198674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8fac459fee4a71478c41da0ee43ef42
+      internalID: -1589383490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924498015b3b28d4c8f598913013b685
+      internalID: 1257917347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e015c3024547969449861c2ab64d1803
+      internalID: -1116349841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39c54d1807d8694abc63089c73cd442
+      internalID: 697514512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a91bac129372d444817fc831988dcd7
+      internalID: -301780988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65172f42228644c498e59492e760eb8b
+      internalID: -118625799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d49088f016d3e45939e2a717143a31
+      internalID: 24325769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trap_animation_24_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 526120045073c2547bbd47215e1ffc56
+      internalID: -341723283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 86bbd7b45b507b746b2f3e6ea07d7d66
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      trap_animation_0: 5159668621130610765
+      trap_animation_0_0: 754959791
+      trap_animation_0_1: 728074280
+      trap_animation_0_2: 2059545988
+      trap_animation_0_3: 1119125022
+      trap_animation_0_4: -518182652
+      trap_animation_0_5: 387588595
+      trap_animation_0_6: -190926791
+      trap_animation_0_7: -92894597
+      trap_animation_0_8: -1629779886
+      trap_animation_1: -3181873047013513522
+      trap_animation_10: 3905323209863592590
+      trap_animation_100: 6433882971425968455
+      trap_animation_101: 4884588175833961359
+      trap_animation_102: 1591105975290183694
+      trap_animation_103: 8226265026591615835
+      trap_animation_104: 7195977539927234504
+      trap_animation_105: 4537473947711863905
+      trap_animation_106: -4454904681854304591
+      trap_animation_107: 8968327034883806555
+      trap_animation_108: 3308433318707008676
+      trap_animation_109: -2033256434240201503
+      trap_animation_10_0: 1983187819
+      trap_animation_10_1: -2029553082
+      trap_animation_10_2: 450009884
+      trap_animation_10_3: 906739070
+      trap_animation_10_4: 1640913914
+      trap_animation_10_5: 147367843
+      trap_animation_10_6: -1142267061
+      trap_animation_10_7: 1502107250
+      trap_animation_10_8: -266173452
+      trap_animation_11: 817341159072259439
+      trap_animation_110: 4967213697368967320
+      trap_animation_111: 8362624895619373938
+      trap_animation_112: -5020208123292048491
+      trap_animation_113: -4020740142564011750
+      trap_animation_114: -2034317221566707173
+      trap_animation_115: 3432206569314292253
+      trap_animation_116: 1561712069638762625
+      trap_animation_117: -3714686897070760437
+      trap_animation_118: -4555938469363509430
+      trap_animation_119: 8915977149486781487
+      trap_animation_11_0: 1046500411
+      trap_animation_11_1: -1511237332
+      trap_animation_11_2: -2051628982
+      trap_animation_11_3: -1989023048
+      trap_animation_11_4: 1919277976
+      trap_animation_11_5: -609463288
+      trap_animation_11_6: 1465841027
+      trap_animation_11_7: -1253357947
+      trap_animation_11_8: -509919614
+      trap_animation_12: -3761326309877276820
+      trap_animation_120: 2375628011204802684
+      trap_animation_121: -4165768794001228790
+      trap_animation_122: -4645730902125646868
+      trap_animation_123: 45334442905438153
+      trap_animation_124: 1981970976445625834
+      trap_animation_125: -9161072487437954590
+      trap_animation_126: -2017810538432634519
+      trap_animation_127: -8152807775577518923
+      trap_animation_128: 4739656973984243983
+      trap_animation_129: 5931442369244537154
+      trap_animation_12_0: 395706112
+      trap_animation_12_1: -2029128908
+      trap_animation_12_2: 1709543271
+      trap_animation_12_3: 1846295696
+      trap_animation_12_4: -1223528244
+      trap_animation_12_5: 2014150759
+      trap_animation_12_6: 2104210927
+      trap_animation_12_7: -1763719003
+      trap_animation_12_8: -1002591798
+      trap_animation_13: -6234721130317223191
+      trap_animation_130: -1901569657370694115
+      trap_animation_131: -4637710666438504175
+      trap_animation_132: 5713973061806235853
+      trap_animation_133: -882982392889641026
+      trap_animation_134: 8204432440310144944
+      trap_animation_135: 3646303307852719219
+      trap_animation_136: -1352277543445873780
+      trap_animation_137: -4994281415004020185
+      trap_animation_138: 8680263433081395324
+      trap_animation_139: 3678359460228068981
+      trap_animation_13_0: 1426865181
+      trap_animation_13_1: 363134327
+      trap_animation_13_2: -1425349720
+      trap_animation_13_3: -1198398879
+      trap_animation_13_4: 136912725
+      trap_animation_13_5: 1056976255
+      trap_animation_13_6: -77248638
+      trap_animation_13_7: 807099887
+      trap_animation_13_8: -157327153
+      trap_animation_14: 5051701749771455801
+      trap_animation_140: 1540533209385748780
+      trap_animation_141: -6473103137014227014
+      trap_animation_142: -8726852853002023474
+      trap_animation_143: 792971986279403245
+      trap_animation_144: 8501640848225300026
+      trap_animation_145: 3325606784273488779
+      trap_animation_146: 854058638468972679
+      trap_animation_147: -3154366264482841095
+      trap_animation_148: -6285557456609509284
+      trap_animation_149: 6229218723109698649
+      trap_animation_14_0: 742249588
+      trap_animation_14_1: -2141545570
+      trap_animation_14_2: 230911448
+      trap_animation_14_3: 2002929405
+      trap_animation_14_4: 79444678
+      trap_animation_14_5: -1021633199
+      trap_animation_14_6: 478031735
+      trap_animation_14_7: 570813125
+      trap_animation_14_8: -332083786
+      trap_animation_15: 7919989764642830309
+      trap_animation_150: 1715961016023935947
+      trap_animation_151: -613756626361904586
+      trap_animation_152: -2063571962366037285
+      trap_animation_153: 1334886984936527881
+      trap_animation_154: 923167557513816137
+      trap_animation_155: -2682106038567230744
+      trap_animation_156: -2440591967497629289
+      trap_animation_157: -4770844926737443954
+      trap_animation_158: -7073795872021033668
+      trap_animation_159: -1021632990051516324
+      trap_animation_15_0: -639413584
+      trap_animation_15_1: 1252319896
+      trap_animation_15_2: -1965136278
+      trap_animation_15_3: 309793843
+      trap_animation_15_4: 1450319674
+      trap_animation_15_5: -697980305
+      trap_animation_15_6: 917579398
+      trap_animation_15_7: -1911083732
+      trap_animation_15_8: -570449761
+      trap_animation_16: 4983595621129237328
+      trap_animation_160: -552776821838730492
+      trap_animation_161: -6519656169509820566
+      trap_animation_162: 2348182345621669988
+      trap_animation_163: -8063351993457178955
+      trap_animation_164: 378050627137814470
+      trap_animation_165: 5106430035464710065
+      trap_animation_166: 8218569713048394245
+      trap_animation_167: -8661020174687531161
+      trap_animation_168: 1131130181077726743
+      trap_animation_169: 5094733599769497305
+      trap_animation_16_0: -942512592
+      trap_animation_16_1: 531690677
+      trap_animation_16_2: -2080858825
+      trap_animation_16_3: 429105202
+      trap_animation_16_4: -1223311880
+      trap_animation_16_5: 976134535
+      trap_animation_16_6: -210799420
+      trap_animation_16_7: 981427740
+      trap_animation_16_8: -876658204
+      trap_animation_17: -6679115454829050586
+      trap_animation_170: 4688526861701729696
+      trap_animation_171: 7982080960039095802
+      trap_animation_172: -6219224597169842389
+      trap_animation_173: 4512359239763895046
+      trap_animation_174: 296591727616523810
+      trap_animation_175: -5337475813920928328
+      trap_animation_176: 14190087358084149
+      trap_animation_177: -1838357754896279363
+      trap_animation_178: -4184937339151031691
+      trap_animation_179: -1368495137107719580
+      trap_animation_17_0: 52976866
+      trap_animation_17_1: 1341704019
+      trap_animation_17_2: 618763139
+      trap_animation_17_3: 660325410
+      trap_animation_17_4: 987883427
+      trap_animation_17_5: 1705793433
+      trap_animation_17_6: -181384974
+      trap_animation_17_7: 812878400
+      trap_animation_17_8: -837349744
+      trap_animation_18: -8805200881487489192
+      trap_animation_180: 773213972939125439
+      trap_animation_181: 6237908259809631077
+      trap_animation_182: -229306121154113837
+      trap_animation_183: -7086833856969493848
+      trap_animation_184: 2791151254876284241
+      trap_animation_185: -3418231769452463947
+      trap_animation_186: 429803754103114672
+      trap_animation_187: 2747387923145224471
+      trap_animation_188: 6521257697227413952
+      trap_animation_189: 5106359170499909490
+      trap_animation_18_0: 1247196226
+      trap_animation_18_1: 408150483
+      trap_animation_18_2: 686594567
+      trap_animation_18_3: 688390625
+      trap_animation_18_4: 477056829
+      trap_animation_18_5: -1345771623
+      trap_animation_18_6: -240542663
+      trap_animation_18_7: 1364293377
+      trap_animation_18_8: -277664589
+      trap_animation_19: -8288362843499940552
+      trap_animation_190: -2201553159787711428
+      trap_animation_191: 1046589424519394253
+      trap_animation_192: 2954620257992598105
+      trap_animation_193: 8295894399116606196
+      trap_animation_194: 6701957037758242998
+      trap_animation_195: 5081257606836017910
+      trap_animation_196: -8667511366725474775
+      trap_animation_197: -5183127331315964479
+      trap_animation_198: -1754887927296349518
+      trap_animation_199: -7497888620953556603
+      trap_animation_19_0: 746882314
+      trap_animation_19_1: -105456700
+      trap_animation_19_2: -913378525
+      trap_animation_19_3: -1358869803
+      trap_animation_19_4: 670884340
+      trap_animation_19_5: 1100362577
+      trap_animation_19_6: 1290083425
+      trap_animation_19_7: -1022762735
+      trap_animation_19_8: -201034385
+      trap_animation_1_0: -2113893152
+      trap_animation_1_1: 801055943
+      trap_animation_1_2: 1437918789
+      trap_animation_1_3: -1848549307
+      trap_animation_1_4: -241914829
+      trap_animation_1_5: 1018297870
+      trap_animation_1_6: -1283723594
+      trap_animation_1_7: 581664673
+      trap_animation_1_8: -1613878014
+      trap_animation_2: 6060364051883591738
+      trap_animation_20: 7629614076396107867
+      trap_animation_200: 2070431025431592904
+      trap_animation_201: -743319971894078910
+      trap_animation_202: -6843690725232005857
+      trap_animation_203: 2005844230539326276
+      trap_animation_204: 5202175318402076650
+      trap_animation_205: 8339366942395177786
+      trap_animation_206: -4352227874722131827
+      trap_animation_207: 7712037855771927202
+      trap_animation_208: -1294672533149486922
+      trap_animation_209: -6217875873646125173
+      trap_animation_20_0: 1700725826
+      trap_animation_20_1: 983368865
+      trap_animation_20_2: -1965535480
+      trap_animation_20_3: -1076144784
+      trap_animation_20_4: 1114961320
+      trap_animation_20_5: 1182815169
+      trap_animation_20_6: -1168350719
+      trap_animation_20_7: -1950178895
+      trap_animation_20_8: 657105281
+      trap_animation_21: 6726077025059017656
+      trap_animation_210: 7108459369335223737
+      trap_animation_211: -8656430636944646493
+      trap_animation_212: 7206854052990796580
+      trap_animation_213: -3889770156536877057
+      trap_animation_214: -1253908645637913177
+      trap_animation_215: -861859844046109472
+      trap_animation_216: -6414113500992027848
+      trap_animation_217: 1851137634524130672
+      trap_animation_218: 4737115807455660199
+      trap_animation_219: 1475499405512157705
+      trap_animation_21_0: -1084251290
+      trap_animation_21_1: 1026171648
+      trap_animation_21_2: -1029479424
+      trap_animation_21_3: 1868229131
+      trap_animation_21_4: 2138165180
+      trap_animation_21_5: -1496353121
+      trap_animation_21_6: 1677393714
+      trap_animation_21_7: -1271445725
+      trap_animation_21_8: -1794926493
+      trap_animation_22: -3034046447496131986
+      trap_animation_220: -279644927462006928
+      trap_animation_221: 5115916656541232803
+      trap_animation_222: 8037977147989011078
+      trap_animation_223: 4232181977769601914
+      trap_animation_224: 3916071278119638364
+      trap_animation_225: 9196946179016066047
+      trap_animation_226: -8534326928221075842
+      trap_animation_227: -7427556848909315303
+      trap_animation_228: 2229457449406351433
+      trap_animation_229: -1716908366447321947
+      trap_animation_22_0: -917123319
+      trap_animation_22_1: 863959555
+      trap_animation_22_2: 1642841391
+      trap_animation_22_3: 2008062805
+      trap_animation_22_4: -1312751730
+      trap_animation_22_5: -246995973
+      trap_animation_22_6: 1956807061
+      trap_animation_22_7: 1754291367
+      trap_animation_22_8: 1835593897
+      trap_animation_23: -5568122852970227344
+      trap_animation_230: -4488856723403191792
+      trap_animation_231: 4638504673773142490
+      trap_animation_232: 7371887919844720708
+      trap_animation_233: 7823627548501983209
+      trap_animation_234: -7436713565810389002
+      trap_animation_235: -7589470825613252027
+      trap_animation_236: -6550914914088100585
+      trap_animation_237: 317323438033712305
+      trap_animation_238: 8225050487183835883
+      trap_animation_239: 5780218458487915454
+      trap_animation_23_0: -784897934
+      trap_animation_23_1: -1933786674
+      trap_animation_23_2: -1797420729
+      trap_animation_23_3: -915849138
+      trap_animation_23_4: 406781423
+      trap_animation_23_5: 2031369636
+      trap_animation_23_6: -410405796
+      trap_animation_23_7: 1548308733
+      trap_animation_23_8: -1643120525
+      trap_animation_24: 4078791978217523183
+      trap_animation_240: 1461257696708043765
+      trap_animation_241: 9220869343755128774
+      trap_animation_242: 5290079379629856885
+      trap_animation_243: 6149467882478093484
+      trap_animation_244: 2215657067353722196
+      trap_animation_245: 2832062076076674349
+      trap_animation_246: 168077916831667515
+      trap_animation_247: 1696988902836750558
+      trap_animation_248: 9164272623655686849
+      trap_animation_249: -5616600302837112740
+      trap_animation_24_0: -14198674
+      trap_animation_24_1: -1589383490
+      trap_animation_24_2: 1257917347
+      trap_animation_24_3: -1116349841
+      trap_animation_24_4: 697514512
+      trap_animation_24_5: -301780988
+      trap_animation_24_6: -118625799
+      trap_animation_24_7: 24325769
+      trap_animation_24_8: -341723283
+      trap_animation_25: -1227787586590896834
+      trap_animation_250: -2711229625864563343
+      trap_animation_251: 3390905759381505167
+      trap_animation_252: 6434412517193759008
+      trap_animation_253: -7598377257306459945
+      trap_animation_254: -7601450361731648129
+      trap_animation_255: -9093872425379682173
+      trap_animation_256: 8265500039821458705
+      trap_animation_257: -7098869641245344851
+      trap_animation_258: -7184780101096916694
+      trap_animation_259: -8624111176038550611
+      trap_animation_26: 6221121424087313889
+      trap_animation_260: -9168566563409353294
+      trap_animation_261: 3536528299168016744
+      trap_animation_262: 7294891031809863715
+      trap_animation_263: -2942476667236312596
+      trap_animation_264: 2682262348140709727
+      trap_animation_265: -1266463793185103594
+      trap_animation_266: 7652542887775502220
+      trap_animation_267: 2655727221520144445
+      trap_animation_268: 7367256182312866663
+      trap_animation_269: 2352884388921662890
+      trap_animation_27: 4719455233259149112
+      trap_animation_270: 6898004954918135732
+      trap_animation_271: 8191746563713949483
+      trap_animation_272: -4101578925707289216
+      trap_animation_273: 1807726611399394662
+      trap_animation_274: 6063607825978593051
+      trap_animation_275: -2478286683546372998
+      trap_animation_276: 3315066018320549511
+      trap_animation_277: -9111693693232777832
+      trap_animation_278: -1356796393848524528
+      trap_animation_279: -6748159380547245390
+      trap_animation_28: 6605838200490068991
+      trap_animation_280: 7861161433877957128
+      trap_animation_281: -3247546528299222836
+      trap_animation_282: -162531779469240223
+      trap_animation_283: 4458627079294212818
+      trap_animation_284: 6270863351125727997
+      trap_animation_285: 8569577499539310407
+      trap_animation_286: 5601746538323810007
+      trap_animation_287: -8326117388234601990
+      trap_animation_288: 334568475287338540
+      trap_animation_289: -7210561224677286606
+      trap_animation_29: -2351090010029108898
+      trap_animation_290: 8221806270750222002
+      trap_animation_291: 3820821489349129086
+      trap_animation_292: 3315036329392822692
+      trap_animation_293: -6994771452242258866
+      trap_animation_294: 8940748013585501780
+      trap_animation_295: 5775929896764912021
+      trap_animation_296: 1221322940825461614
+      trap_animation_297: -5597132256589374649
+      trap_animation_298: 1335686352911364063
+      trap_animation_299: -1359515416987871855
+      trap_animation_2_0: 2019788973
+      trap_animation_2_1: -1789087997
+      trap_animation_2_2: -372011122
+      trap_animation_2_3: 247842292
+      trap_animation_2_4: 1692213049
+      trap_animation_2_5: -1489969889
+      trap_animation_2_6: 1701254625
+      trap_animation_2_7: 1400109216
+      trap_animation_2_8: -1966378241
+      trap_animation_3: -3278529959534556783
+      trap_animation_30: -306339745072000830
+      trap_animation_300: -328260869306306920
+      trap_animation_301: -5243065837803478505
+      trap_animation_302: -39708475501451895
+      trap_animation_303: -4349766942464300434
+      trap_animation_304: -7228872493962406863
+      trap_animation_305: 2640639704949372587
+      trap_animation_306: -1581251212772936732
+      trap_animation_307: -647170371220790651
+      trap_animation_308: 4541204881677928850
+      trap_animation_309: 8956266701911595436
+      trap_animation_31: 7658755416174818106
+      trap_animation_310: -2006149426452427183
+      trap_animation_311: -6377760106074909830
+      trap_animation_312: 3030947684312334754
+      trap_animation_313: 5736526001717274981
+      trap_animation_314: -7162451443924807485
+      trap_animation_315: 8140776487217070659
+      trap_animation_316: -7235549694238601468
+      trap_animation_317: 3639865664703517955
+      trap_animation_318: 10868049453026045
+      trap_animation_319: -4742400347781759841
+      trap_animation_32: 3249192422106418751
+      trap_animation_320: 1654606509384565514
+      trap_animation_321: 2991754907001356618
+      trap_animation_322: -6166961271435919401
+      trap_animation_323: 2432136623407522635
+      trap_animation_324: -5141209290144964116
+      trap_animation_325: -2132216529164701919
+      trap_animation_326: -3105772697216335464
+      trap_animation_327: 7217293479681325982
+      trap_animation_328: 1901234673658499820
+      trap_animation_329: -6602449566194989146
+      trap_animation_33: 8947384933930696425
+      trap_animation_330: 1934212160787222278
+      trap_animation_331: -115914467805643013
+      trap_animation_332: 4886095741191322107
+      trap_animation_333: 5313647316647103176
+      trap_animation_334: 708468230910520289
+      trap_animation_335: -4543922670531672392
+      trap_animation_336: 1591527444876979867
+      trap_animation_337: 32561071920400374
+      trap_animation_338: -1644961527786722562
+      trap_animation_339: 5449452560997202013
+      trap_animation_34: 7608336259042892122
+      trap_animation_340: 8010315830731275671
+      trap_animation_341: 6487790099220025389
+      trap_animation_342: 4663060099633933635
+      trap_animation_343: 1097322818106554542
+      trap_animation_344: -4706440825023972818
+      trap_animation_345: -2748591113618736185
+      trap_animation_346: 6117717237795853695
+      trap_animation_347: -4143677241643705495
+      trap_animation_348: 3777984695550435427
+      trap_animation_349: -4825602816847228563
+      trap_animation_35: -348344332542139241
+      trap_animation_350: 9073988196268136444
+      trap_animation_351: 3148450205488483590
+      trap_animation_352: -7118483713716829725
+      trap_animation_353: -616900217372794198
+      trap_animation_354: -5042490525240090554
+      trap_animation_355: 4481911998950038813
+      trap_animation_356: -7607676411349745335
+      trap_animation_357: 5106971906600893680
+      trap_animation_358: -6600068116684820352
+      trap_animation_359: 3291942916181242963
+      trap_animation_36: 7200121611940081206
+      trap_animation_360: 3290419528880619426
+      trap_animation_361: 6765416911614468349
+      trap_animation_362: -2675266037883804549
+      trap_animation_363: -5646568253572678797
+      trap_animation_364: -5962006496821554973
+      trap_animation_365: 2932249175438528690
+      trap_animation_366: 1018161405329918814
+      trap_animation_367: 1474911490155762405
+      trap_animation_368: 8177330084174288023
+      trap_animation_369: -7138403359236706477
+      trap_animation_37: 6307071267507060655
+      trap_animation_370: -6109220711894938923
+      trap_animation_371: 5137133377509546529
+      trap_animation_372: 5982808073899720049
+      trap_animation_373: -658758637909824449
+      trap_animation_374: -9191768912072788005
+      trap_animation_375: -3986243306482789606
+      trap_animation_376: -367339357878959130
+      trap_animation_377: 2494526544466246629
+      trap_animation_378: -3916868932357411166
+      trap_animation_379: -288297883913773602
+      trap_animation_38: -7080850961125899787
+      trap_animation_380: -1641177261371813631
+      trap_animation_381: 3073477917154870798
+      trap_animation_382: 2698333571540102713
+      trap_animation_383: -7337254266547215855
+      trap_animation_384: -294792663776410154
+      trap_animation_385: -1651955590089016840
+      trap_animation_386: -4329958076813803446
+      trap_animation_387: -7783485430591913605
+      trap_animation_388: 8612850877475693591
+      trap_animation_389: 753026612408688597
+      trap_animation_39: 7014152625603634809
+      trap_animation_390: 5570000784329620799
+      trap_animation_391: 9196617046732402493
+      trap_animation_392: 6971829652337041713
+      trap_animation_393: -5379335692520893887
+      trap_animation_394: -5510041996574692727
+      trap_animation_395: 1039718526359993348
+      trap_animation_396: 3155188358077107377
+      trap_animation_397: -6278367916156993354
+      trap_animation_398: -8267845718747503668
+      trap_animation_399: 3591134328928562472
+      trap_animation_3_0: -596559743
+      trap_animation_3_1: 713004864
+      trap_animation_3_2: 84014844
+      trap_animation_3_3: 1337131751
+      trap_animation_3_4: -1618190485
+      trap_animation_3_5: -1659176155
+      trap_animation_3_6: -376614847
+      trap_animation_3_7: -180847214
+      trap_animation_3_8: -2142767823
+      trap_animation_4: -2642446536169503005
+      trap_animation_40: -2008729658790606464
+      trap_animation_400: 1518928020060494411
+      trap_animation_401: -4078411002028447695
+      trap_animation_402: 1080959385805766950
+      trap_animation_403: -3131426557880923716
+      trap_animation_404: 4457905867390399677
+      trap_animation_405: -4633213468822315466
+      trap_animation_406: -3753733738513367252
+      trap_animation_407: -9173329275147688741
+      trap_animation_408: -1381436289069812533
+      trap_animation_409: 8086780719670887398
+      trap_animation_41: -5996362787090189987
+      trap_animation_410: 3770357785567373351
+      trap_animation_42: 3170947651086856939
+      trap_animation_43: -419978204748257644
+      trap_animation_44: 3968521399707093362
+      trap_animation_45: 2773370689164954630
+      trap_animation_46: -7380491446540059994
+      trap_animation_47: 8553580877001632781
+      trap_animation_48: -5216101591813361611
+      trap_animation_49: 6831305030123887075
+      trap_animation_4_0: 1090884495
+      trap_animation_4_1: 1141894642
+      trap_animation_4_2: -247047754
+      trap_animation_4_3: 283618054
+      trap_animation_4_4: 972753611
+      trap_animation_4_5: 740979516
+      trap_animation_4_6: -2145320211
+      trap_animation_4_7: 1696881925
+      trap_animation_4_8: 1043098594
+      trap_animation_5: 4907533917192894730
+      trap_animation_50: -6696102372842852813
+      trap_animation_51: 7011609371734515598
+      trap_animation_52: -3804758069237369112
+      trap_animation_53: 4082657779440144602
+      trap_animation_54: -4301575917442865455
+      trap_animation_55: -8234007154079480876
+      trap_animation_56: -5641816661257263991
+      trap_animation_57: -2077464138820555203
+      trap_animation_58: 5504216558167386018
+      trap_animation_59: 3615348436892379197
+      trap_animation_5_0: -713323582
+      trap_animation_5_1: 704246856
+      trap_animation_5_2: 669289576
+      trap_animation_5_3: -878850368
+      trap_animation_5_4: 1753367318
+      trap_animation_5_5: 1545814377
+      trap_animation_5_6: 264235051
+      trap_animation_5_7: 1081712100
+      trap_animation_5_8: -1446572769
+      trap_animation_6: -6510833782055802075
+      trap_animation_60: -5676272720943082267
+      trap_animation_61: 3815017995084081092
+      trap_animation_62: 9047429698204461729
+      trap_animation_63: 6773109738297377222
+      trap_animation_64: 4150934917270331395
+      trap_animation_65: 6141870671894017715
+      trap_animation_66: 8512429416836302053
+      trap_animation_67: -7189784123297485869
+      trap_animation_68: 8805440667057559448
+      trap_animation_69: 3961073894594198956
+      trap_animation_6_0: 2007135437
+      trap_animation_6_1: 1137102478
+      trap_animation_6_2: -1426786534
+      trap_animation_6_3: 1989783758
+      trap_animation_6_4: -44785880
+      trap_animation_6_5: -1298525861
+      trap_animation_6_6: 581576987
+      trap_animation_6_7: 2086281654
+      trap_animation_6_8: 500297785
+      trap_animation_7: 7514011147361318255
+      trap_animation_70: -8101888508888099801
+      trap_animation_71: -2733522446891538280
+      trap_animation_72: -6193987723930800913
+      trap_animation_73: -8974701610431864580
+      trap_animation_74: -529253269754908687
+      trap_animation_75: -2046072623833945605
+      trap_animation_76: 815831139453694917
+      trap_animation_77: 4269204268280933970
+      trap_animation_78: -2342761774098683909
+      trap_animation_79: 1580789953481479559
+      trap_animation_7_0: 949868138
+      trap_animation_7_1: 1987959052
+      trap_animation_7_2: -706286163
+      trap_animation_7_3: -1677537023
+      trap_animation_7_4: -604351807
+      trap_animation_7_5: 688800898
+      trap_animation_7_6: -710186383
+      trap_animation_7_7: -452278137
+      trap_animation_7_8: -383581424
+      trap_animation_8: 277962840767097870
+      trap_animation_80: 2192782746588930913
+      trap_animation_81: -4586845125878876294
+      trap_animation_82: -3595293789447213658
+      trap_animation_83: 4174061329851274876
+      trap_animation_84: 7338761621046795049
+      trap_animation_85: 7614402626560073991
+      trap_animation_86: 8074008414057668978
+      trap_animation_87: 1188020536394697843
+      trap_animation_88: -6569583744886648444
+      trap_animation_89: 682643272294819662
+      trap_animation_8_0: 1634363557
+      trap_animation_8_1: 16701747
+      trap_animation_8_2: 1619405226
+      trap_animation_8_3: 1623928508
+      trap_animation_8_4: -1756521223
+      trap_animation_8_5: -340916176
+      trap_animation_8_6: -1691827251
+      trap_animation_8_7: 162724880
+      trap_animation_8_8: 29946093
+      trap_animation_9: -3862876964262839824
+      trap_animation_90: -5637912457619309623
+      trap_animation_91: -158462351748771911
+      trap_animation_92: -1516182031911368755
+      trap_animation_93: 4968785379596200875
+      trap_animation_94: -1042497458547266292
+      trap_animation_95: 4577013940979970818
+      trap_animation_96: 7929122243608511086
+      trap_animation_97: -154842375719404168
+      trap_animation_98: -8261595902836389525
+      trap_animation_99: -5255923459355465233
+      trap_animation_9_0: -494597252
+      trap_animation_9_1: 1477730803
+      trap_animation_9_2: -1936801429
+      trap_animation_9_3: 1850466563
+      trap_animation_9_4: 1040069728
+      trap_animation_9_5: 1125788545
+      trap_animation_9_6: -1102190467
+      trap_animation_9_7: -358583650
+      trap_animation_9_8: 604934612
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
