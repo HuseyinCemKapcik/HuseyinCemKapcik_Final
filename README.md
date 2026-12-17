@@ -1,1 +1,0 @@
-# HuseyinCemKapcik-Final_HuseyinCem
